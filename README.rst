@@ -1,6 +1,11 @@
 tinyecs-compsys-base
 ====================
 
+.. warning::
+   This is released under the _"release early, release often"_ model, there is
+   a reason the version numbers are so low.  Things are somewhat solid, but
+   expect breakage.
+
 These are some very basic and framework independent components.
 
 ``tinyecs.compsys.base`` provides a set of components and systems that are

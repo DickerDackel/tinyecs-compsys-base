@@ -1,3 +1,10 @@
+# v0.0.8
+
+- Starting with this release, I'll upload all tinyecs-compsys-* packages when
+  one has relevant updates, to always provide an easy method to make sure all
+  packages belong with each other.
+
+  No actual code changes in this release, only minor doc updates
 # v0.0.5
 
 - Allow multiple followups
